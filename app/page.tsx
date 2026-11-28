@@ -402,16 +402,76 @@ export default function Page() {
               <span className="mini-label">Nuestros pilares</span>
               <ul>
                 {[
-                  "Básica primaria, secundaria y media vocacional",
-                  "Modalidad cíclica para jóvenes y adultos",
-                  "Bachillerato académico–técnico con énfasis empresarial",
+                  "El estudiante: centro de la acción pedagógica",
+                  "La institución: espacio deliberante y participativo",
+                  "Procesos pedagógicos hacia una autonomía crítica",
+                  "Formación integral en contextos reales",
                 ].map((item, i) => (
                   <li key={item} style={{ transitionDelay: `${i * 80}ms` }}>
                     <CheckCircle2 size={18} /> {item}
                   </li>
                 ))}
               </ul>
+              <span className="mini-label integral-label">
+                Formación integral
+              </span>
+              <div
+                className="integral-tags"
+                aria-label="Dimensiones de la formación integral"
+              >
+                {[
+                  "Cognoscitiva",
+                  "Valorativa",
+                  "Participativa",
+                  "Afectiva",
+                  "Laboral",
+                ].map((dimension) => (
+                  <span key={dimension}>{dimension}</span>
+                ))}
+              </div>
             </div>
+          </div>
+        </section>
+
+        <section className="section mission-section" id="mision-vision">
+          <div className="section-heading" data-reveal>
+            <div>
+              <p className="eyebrow">Nuestro propósito</p>
+              <h2>
+                Misión y <em>visión</em>
+              </h2>
+            </div>
+            <p>
+              El norte que guía cada clase, cada acompañamiento y cada proyecto
+              en BEFAC.
+            </p>
+          </div>
+          <div className="mission-grid">
+            <article className="mission-card" data-reveal>
+              <span className="mini-label">Misión</span>
+              <p>
+                Formar ciudadanos éticos y moralmente responsables, con un
+                desarrollo integral que les permita desempeñarse con éxito en lo
+                personal y lo social y convertirse en miembros activos de su
+                comunidad, la región y el país. Nuestro currículo responde a sus
+                necesidades e intereses y fomenta proyectos que generan
+                microempresas y apoyan a las comunidades.
+              </p>
+            </article>
+            <article
+              className="mission-card dark-card"
+              data-reveal
+              style={{ transitionDelay: "100ms" }}
+            >
+              <span className="mini-label">Visión</span>
+              <p>
+                Ser líderes en la enseñanza y el aprendizaje de jóvenes y
+                adultos de todo el Cauca, ampliando la alfabetización y el
+                desarrollo integral —individual y colectivo— en una región
+                multiétnica, a partir de las experiencias socioculturales del
+                medio para transformarlo positivamente.
+              </p>
+            </article>
           </div>
         </section>
 
@@ -446,7 +506,7 @@ export default function Page() {
               </p>
               <p>
                 La institución funciona conforme a los decretos reglamentarios
-                3011 de 1997 y 1860 de 2002 de la Secretaría de Educación,
+                3011 de 1997 y 1860 de 1994 de la Secretaría de Educación,
                 Cultura y Deportes del departamento del Cauca. Está enfocada a
                 la re inclusión social y económica de miembros de las fuerzas
                 públicas afectados por algún nivel de mutilación en su
@@ -477,7 +537,7 @@ export default function Page() {
                 [
                   "04",
                   "Datos institucionales",
-                  "Licencia de funcionamiento: Resolución 4124 de 2010 · NIT 34.559.338-8 · Código DANE 31900100440.",
+                  "Licencia de funcionamiento: Resolución 4124 de 2010 · NIT 34.559.338-8 · Código DANE 319001004404.",
                 ],
               ].map(([num, title, text], i) => (
                 <article
@@ -677,6 +737,18 @@ export default function Page() {
               </article>
             </div>
           </div>
+          <div className="schedule-box" data-reveal>
+            <span className="mini-label">Horarios y atención</span>
+            <h3>Clases nocturnas y sabatinas</h3>
+            <p>
+              <strong>Lunes a viernes:</strong> 7:00 p.m. a 10:00 p.m. ·{" "}
+              <strong>Sábados:</strong> 7:00 a.m. a 12:00 m. y 2:00 p.m. a 6:00
+              p.m.
+            </p>
+            <p>
+              Oficina administrativa: Carrera 8 No. 3-10, Piso 2, Popayán.
+            </p>
+          </div>
         </section>
 
         <section className="section students-section" id="estudiantes">
@@ -745,6 +817,19 @@ export default function Page() {
                 enriqueciendo las prácticas pedagógicas con las TIC.
               </p>
               <strong>Equilibrio entre la pedagogía y la tecnología.</strong>
+              <p className="fpv-note">
+                <strong>Un modelo que se adapta a tu vida</strong>
+                Nuestra Formación Presencial y Virtual (F.P.V.) combina un 40%
+                de encuentros presenciales con un 60% de trabajo virtual guiado:
+                avanzas con guías modulares y tutoriales que fortalecen tu
+                autoformación, sin dejar de trabajar ni de cuidar a tu familia.
+              </p>
+              <p className="fpv-note">
+                <strong>Tu experiencia también cuenta</strong>
+                Conforme al Decreto 3011 de 1997, evaluamos y reconocemos los
+                conocimientos, experiencias y prácticas que ya adquiriste, para
+                ubicarte en el ciclo que realmente te corresponde.
+              </p>
               <span className="mini-label">Nuestros módulos</span>
               <div className="module-tags">
                 {moduleTags.map((tag, i) => (
@@ -982,7 +1067,7 @@ export default function Page() {
           <p>
             Bachillerato Formal de Adultos del Cauca
             <br />
-            NIT 34.559.338-8 · Resolución 4124 de 2010 · DANE 31900100440
+            NIT 34.559.338-8 · Resolución 4124 de 2010 · DANE 319001004404
             <br />
             Contacto:{" "}
             <a href={phonePrimary.href}>{phonePrimary.display}</a> ·{" "}

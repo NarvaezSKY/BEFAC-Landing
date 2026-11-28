@@ -57,3 +57,25 @@ h1 em, h2 em { color: var(--red); font-style: italic; }
 .site-footer > p a:hover { color: #fff; }
 .team-card small a:hover { color: var(--red); }
 
+/* Contenido del manual de convivencia */
+.mission-section { background: #fff; }
+.mission-grid { display: grid; gap: 20px; grid-template-columns: 1fr 1fr; }
+.mission-card { background: #eae4dc; padding: 38px 36px; }
+.mission-card.dark-card { background: #292728; color: #fff; }
+.mission-card .mini-label { display: block; margin-bottom: 18px; }
+.mission-card.dark-card .mini-label { color: #f1b6b5; }
+.mission-card p { font-family: var(--serif); font-size: 19px; line-height: 1.55; margin: 0; }
+.mission-card.dark-card p { color: #d6cfce; }
+.objectives ul { flex-wrap: wrap; gap: 28px; }
+.integral-label { display: block; margin-top: 22px; }
+.integral-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.integral-tags span { border: 1px solid #c5b9ae; border-radius: 999px; color: #625e5b; font-size: 10px; letter-spacing: .05em; padding: 7px 12px; text-transform: uppercase; }
+.virtual-copy > p.fpv-note { border-top: 1px solid #ce6063; margin: 22px 0 0; padding-top: 18px; }
+.fpv-note strong { color: #fff; display: block; font-family: var(--serif); font-size: 17px; font-weight: 400; margin-bottom: 6px; }
+.schedule-box { border-top: 1px solid #dcd6cf; margin-top: 40px; padding-top: 24px; }
+.schedule-box h3 { font-family: var(--serif); font-size: 22px; font-weight: 400; margin: 12px 0; }
+.schedule-box p { color: var(--muted); font-size: 12px; line-height: 1.7; margin: 0; }
+.schedule-box p + p { margin-top: 8px; }
+.schedule-box strong { color: var(--red); font-weight: 700; }
+@media (max-width: 800px) { .mission-grid { grid-template-columns: 1fr; }.mission-card { padding: 30px 26px; } }
+
