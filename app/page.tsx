@@ -30,6 +30,9 @@ import school10 from "@/components/img/10.jpg";
 import school11 from "@/components/img/11.jpg";
 import school12 from "@/components/img/12.jpg";
 import school13 from "@/components/img/13.jpg";
+import school14 from "@/components/img/14.jpeg";
+import school15 from "@/components/img/15.jpeg";
+import school16 from "@/components/img/16.jpeg";
 import rectoraImg from "@/components/img/Rectora.png";
 import fundadorImg from "@/components/img/Fundador.png";
 import logoImg from "@/components/img/logo.png";
@@ -121,6 +124,21 @@ const studentPhotos = [
   {
     src: school13.src,
     alt: "Jornada educativa del bachillerato de adultos BEFAC",
+    className: "student-photo-banner",
+  },
+  {
+    src: school14.src,
+    alt: "Estudiantes de BEFAC en una jornada de formación",
+    className: "",
+  },
+  {
+    src: school15.src,
+    alt: "Actividad académica del bachillerato de adultos BEFAC",
+    className: "",
+  },
+  {
+    src: school16.src,
+    alt: "Comunidad educativa de BEFAC en el Cauca",
     className: "student-photo-banner",
   },
 ];
