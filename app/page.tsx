@@ -978,6 +978,20 @@ export default function Page() {
                 <strong>Avenida Aeropuerto, Colegio INEM · Popayán</strong>
               </span>
             </div>
+            <div className="enroll-requirements">
+              <span className="mini-label">Documentos necesarios</span>
+              <ul>
+                <li>Fotocopia del documento de identidad y del registro civil.</li>
+                <li>Certificados de estudios de los años cursados.</li>
+                <li>3 fotos 3x4 tamaño cédula y examen de sangre (serología).</li>
+                <li>Carpeta colgante y observador del alumno del colegio de donde viene.</li>
+                <li>Camibuso de uso obligatorio (valor $39.000) y pago de matrícula/pensiones.</li>
+              </ul>
+              <p className="enroll-requirements-note">
+                Inicio de clases (II semestre 2026): 16 de enero de 2027. Confirma
+                valores y disponibilidad al momento de la inscripción.
+              </p>
+            </div>
           </div>
           <div
             className="form-card"
